@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Outfit:wght@400..900&family=Roboto:wght@400..900&display=swap');
+
+/* Tailwind CSS v4 Dark Mode Selector Configuration */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "Roboto", "Outfit", system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply transition-colors duration-300;
+  }
+}
+:root {
+  /* Updated: Left = Light Blue, Center = White, Right = Muted Light Blue */
+  --nav-bg-gradient: linear-gradient(to right, #c2dcee 0%, #ffffff 48%, #ffffff 52%, #e5eef4 100%);
+  
+  --nav-bg-mobile: #ffffff; /* Mobile ke liye solid white behtar rahega */
+
+  /* Baqi variables wese hi rahenge */
+  --nav-text-primary: #334155;
+  --nav-text-hover: #0284c7;
+  --btn-partner-border: #94a3b8;
+  --btn-partner-text: #475569;
+  --btn-partner-bg-hover: rgba(2, 132, 199, 0.05);
+  --btn-reg-bg: #ffcfd6; 
+  --btn-reg-text: #ffffff;
+  --btn-reg-hover: #ffc2ca;
+   
+}
