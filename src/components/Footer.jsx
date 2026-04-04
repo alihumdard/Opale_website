@@ -1,32 +1,39 @@
-import React from 'react';
-
 export default function Footer() {
   return (
-    <footer className="bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 p-10 mt-12 border-t border-slate-100 dark:border-slate-800 transition-colors duration-300">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
-        <div className="col-span-1 border-b md:border-0 pb-6 md:pb-0">
-          <p className="text-2xl font-bold text-slate-800 dark:text-white mb-4">pale</p>
-          <p className="text-sm">Connecting global markets with the best of Chinese manufacturing.</p>
-        </div>
-        <div>
-          <h4 className="font-bold text-slate-800 dark:text-white mb-4">Services</h4>
-          <ul className="space-y-2 text-sm">
-            <li className="hover:text-blue-500 cursor-pointer">Product Sourcing</li>
-            <li className="hover:text-blue-500 cursor-pointer">Quality Check</li>
-            <li className="hover:text-blue-500 cursor-pointer">Shipping</li>
-          </ul>
-        </div>
-        <div>
-          <h4 className="font-bold text-slate-800 dark:text-white mb-4">Company</h4>
-          <ul className="space-y-2 text-sm">
-            <li className="hover:text-blue-500 cursor-pointer">About Us</li>
-            <li className="hover:text-blue-500 cursor-pointer">Contact</li>
-            <li className="hover:text-blue-500 cursor-pointer">Privacy Policy</li>
-          </ul>
-        </div>
+    <footer className="w-full bg-black text-white px-8 md:px-12 py-6">
+      {/* Top row: nav links + instagram icon */}
+      <div className="flex items-center justify-between">
+        <nav className="flex items-center gap-8">
+          <a href="#" className="text-white text-sm font-medium hover:opacity-70 transition-opacity">Contact</a>
+          <a href="#" className="text-white text-sm font-medium hover:opacity-70 transition-opacity">Inscription</a>
+          <a href="#" className="text-white text-sm font-medium hover:opacity-70 transition-opacity">Blog</a>
+        </nav>
+
+        {/* Instagram icon */}
+        <a href="#" className="text-white hover:opacity-70 transition-opacity" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.8" fill="white" stroke="none" />
+          </svg>
+        </a>
       </div>
-      <div className="mt-12 text-center text-xs border-t border-slate-200 dark:border-slate-800 pt-6">
-        <p>&copy; 2026 Pale Project. All rights reserved.</p>
+
+      {/* Divider */}
+      <hr className="border-gray-700 my-5" />
+
+      {/* Bottom row: copyright + legal links */}
+      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-sm text-white/80">
+        <div className="leading-relaxed">
+          <p>© 2025 Opale. All rights reserved</p>
+          <p>Developed by Ciméa.</p>
+        </div>
+
+        <nav className="flex items-center gap-6">
+          <a href="#" className="underline underline-offset-2 hover:opacity-70 transition-opacity text-white text-sm">T&Cs</a>
+          <a href="#" className="underline underline-offset-2 hover:opacity-70 transition-opacity text-white text-sm">Legal Notice</a>
+          <a href="#" className="underline underline-offset-2 hover:opacity-70 transition-opacity text-white text-sm">Privacy Policy</a>
+        </nav>
       </div>
     </footer>
   );

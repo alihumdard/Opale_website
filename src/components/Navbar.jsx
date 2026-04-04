@@ -1,11 +1,17 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import logo from "../assets/images/logo.png";
 
 export default function Navbar() {
   const [langOpen, setLangOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const navLinks = ["About", "Blog", "FAIR B2B Solution", "Contact"];
+  const navLinks = [
+    { name: "About", path: "/about" },
+    { name: "Blog", path: "/blog" },
+    { name: "FAIR B2B Solution", path: "/solution" },
+    { name: "Contact", path: "/contact" },
+  ];
   const languages = ["English", "Français", "Español", "Deutsch"];
 
   return (
@@ -17,9 +23,9 @@ export default function Navbar() {
       <div className="max-w-[1280px] mx-auto px-6 h-[72px] flex items-center justify-between">
         
         {/* ── Logo ── */}
-        <a href="/" className="flex items-center gap-2 no-underline">
+        <Link to="/" className="flex items-center gap-2 no-underline">
           <img src={logo} className="w-[149px] h-auto" alt="Opale" />
-        </a>
+        </Link>
 
         {/* ── Desktop Nav Links ── */}
         <div className="hidden lg:flex items-center gap-4">
@@ -58,13 +64,13 @@ export default function Navbar() {
           {/* Nav Items */}
           <div className="flex items-center gap-5 mr-4">
             {navLinks.map((item) => (
-              <a
-                key={item}
-                href="#"
+              <Link
+                key={item.name}
+                to={item.path}
                 className="text-[15px] font-medium text-[var(--nav-text-primary)] no-underline whitespace-nowrap hover:text-[var(--nav-text-hover)] transition-all duration-200"
               >
-                {item}
-              </a>
+                {item.name}
+              </Link>
             ))}
           </div>
 
@@ -118,13 +124,14 @@ export default function Navbar() {
           style={{ backgroundColor: "var(--nav-bg-mobile)" }}
         >
           {navLinks.map((item) => (
-            <a
-              key={item}
-              href="#"
+            <Link
+              key={item.name}
+              to={item.path}
+              onClick={() => setMobileOpen(false)}
               className="py-3 px-2 text-[15px] font-medium text-[var(--nav-text-primary)] no-underline border-b border-white/40 last:border-0"
             >
-              {item}
-            </a>
+              {item.name}
+            </Link>
           ))}
           <div className="flex flex-col gap-3 mt-4">
             <a

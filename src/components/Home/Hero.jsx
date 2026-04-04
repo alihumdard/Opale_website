@@ -5,6 +5,11 @@ import {
   faCheck,
   faStar,
 } from "@fortawesome/free-solid-svg-icons";
+import logo2 from "../../assets/images/logo2.png";
+import logo3 from "../../assets/images/logo3.png";
+import logo4 from "../../assets/images/logo4.png";
+import logo5 from "../../assets/images/logo5.png";
+import logo6 from "../../assets/images/logo6.png";
 const features = [
   { text: "Free Analysis", containerWidth: "w-[133px]" },
   { text: "Takes 15 second", containerWidth: "w-[159px]" },
@@ -18,11 +23,113 @@ const Hero = () => {
       <div className="absolute top-[-10%] right-[-10%] w-[800px] h-[800px] bg-[#c2dcee] rounded-full filter blur-[150px] opacity-40 pointer-events-none"></div>
 
       {/* Decorative Symbols */}
-      <div className="absolute top-32 left-[10%] text-sky-200 opacity-40 text-4xl transform rotate-12">
+      <div className="absolute top-32 left-[10%] text-sky-400 opacity-40 text-6xl transform rotate-12">
         +
       </div>
-      <div className="absolute bottom-32 right-[10%] text-blue-200 opacity-40 text-6xl transform -rotate-12">
-        +
+      <div className="absolute bottom-10 left-[0.5%]  opacity-80 text-6xl transform -rotate-12">
+        <svg
+          width="198"
+          height="145"
+          viewBox="0 0 198 145"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g opacity="0.6" filter="url(#filter0_f_65_1072)">
+            <path
+              d="M191.546 27.8838C180.367 36.8451 169.72 35.6536 161.95 34.7917C154.979 34.0185 151.708 33.8157 147.272 37.3648C142.848 40.9138 142.316 44.146 141.556 51.13C140.706 58.8999 139.54 69.547 128.361 78.5083C117.181 87.4697 106.534 86.2782 98.7642 85.4163C91.7929 84.6431 88.5227 84.4403 84.0864 87.9893C79.6627 91.5384 79.1304 94.7705 78.3699 101.742C77.5206 109.512 76.3545 120.159 65.175 129.12C53.9956 138.082 43.3485 136.89 35.5786 136.028C28.6073 135.255 25.337 135.052 20.9007 138.601L8.22559 122.77C19.4051 113.809 30.0522 115 37.822 115.862C44.7934 116.635 48.0636 116.838 52.4999 113.289C56.9235 109.74 57.4559 106.508 58.2164 99.5364C59.0656 91.7665 60.2317 81.1194 71.4112 72.1581C82.5907 63.1967 93.2379 64.3882 101.008 65.2501C107.979 66.0233 111.249 66.2261 115.686 62.6771C120.122 59.128 120.642 55.8959 121.402 48.9118C122.251 41.142 123.417 30.4948 134.597 21.5335C145.776 12.5722 156.423 13.7636 164.193 14.6255C171.165 15.3987 174.435 15.6015 178.871 12.0525L191.546 27.8838Z"
+              fill="white"
+              fillOpacity="0.27"
+            />
+            <path
+              d="M178.53 11.6285C182.03 16.0005 181.372 22.6085 176.179 24.7061C168.273 27.8994 160.992 27.0861 155.27 26.4514C148.299 25.6782 145.029 25.4754 140.592 29.0244C136.169 32.5735 135.636 35.8057 134.876 42.7897C134.027 50.5595 132.861 61.2067 121.681 70.168C110.502 79.1293 99.8544 77.9379 92.0845 77.076C85.1132 76.3028 81.8431 76.1 77.4068 79.649C72.9831 83.1981 72.4508 86.4302 71.6902 93.4016C70.841 101.171 69.6749 111.819 58.4954 120.78C47.3159 129.741 36.6688 128.55 28.8989 127.688C26.8684 127.463 25.1519 127.286 23.6291 127.236C18.0307 127.053 11.3838 126.717 7.88289 122.345C4.38247 117.973 5.04093 111.365 10.2339 109.267C18.1394 106.074 25.421 106.887 31.1424 107.522C38.1138 108.295 41.3839 108.498 45.8202 104.949C50.2438 101.4 50.7762 98.1674 51.5367 91.1961C52.3859 83.4262 53.5521 72.7791 64.7316 63.8177C75.9111 54.8564 86.5582 56.0479 94.328 56.9098C101.299 57.683 104.57 57.8858 109.006 54.3367C113.442 50.7877 113.962 47.5555 114.722 40.5715C115.572 32.8016 116.738 22.1545 127.917 13.1932C139.097 4.23184 149.744 5.42331 157.514 6.28522C159.544 6.51042 161.261 6.68723 162.783 6.73704C168.382 6.92017 175.029 7.25594 178.53 11.6285Z"
+              fill="url(#paint0_linear_65_1072)"
+            />
+          </g>
+          <defs>
+            <filter
+              id="filter0_f_65_1072"
+              x="0.000195503"
+              y="1.23978e-05"
+              width="197.246"
+              height="144.301"
+              filterUnits="userSpaceOnUse"
+              colorInterpolationFilters="sRGB"
+            >
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend
+                mode="normal"
+                in="SourceGraphic"
+                in2="BackgroundImageFix"
+                result="shape"
+              />
+              <feGaussianBlur
+                stdDeviation="2.85"
+                result="effect1_foregroundBlur_65_1072"
+              />
+            </filter>
+            <linearGradient
+              id="paint0_linear_65_1072"
+              x1="93.2063"
+              y1="3.71216"
+              x2="93.2063"
+              y2="130.261"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stopColor="white" stopOpacity="0" />
+              <stop offset="1" stopColor="#83CFEF" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div className="absolute bottom-50 right-[10%]  opacity-80 text-6xl transform -rotate-12">
+        <svg
+          width="151"
+          height="151"
+          viewBox="0 0 151 151"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g filter="url(#filter0_f_65_1079)">
+            <path
+              d="M111.758 11.6737C124.501 19.0309 128.868 35.3256 121.511 48.0686L111.52 65.3739L128.825 75.3651C141.568 82.7223 145.934 99.0166 138.577 111.76C131.22 124.503 114.926 128.869 102.183 121.511L84.8773 111.52L74.8861 128.825C67.5288 141.569 51.2334 145.935 38.4903 138.578C25.7475 131.22 21.3818 114.925 28.7389 102.182L38.7301 84.8771L21.4257 74.8864C8.68261 67.5292 4.31661 51.2351 11.6738 38.492C19.0311 25.749 35.3252 21.3829 48.0683 28.7401L65.3727 38.7309L75.3639 21.4256C82.7211 8.68282 99.0154 4.31684 111.758 11.6737Z"
+              fill="url(#paint0_linear_65_1079)"
+            />
+          </g>
+          <defs>
+            <filter
+              id="filter0_f_65_1079"
+              x="-0.000391006"
+              y="-2.47955e-05"
+              width="150.251"
+              height="150.252"
+              filterUnits="userSpaceOnUse"
+              colorInterpolationFilters="sRGB"
+            >
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
+              <feBlend
+                mode="normal"
+                in="SourceGraphic"
+                in2="BackgroundImageFix"
+                result="shape"
+              />
+              <feGaussianBlur
+                stdDeviation="4.05"
+                result="effect1_foregroundBlur_65_1079"
+              />
+            </filter>
+            <linearGradient
+              id="paint0_linear_65_1079"
+              x1="111.759"
+              y1="11.6742"
+              x2="38.4911"
+              y2="138.578"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stopColor="#83CFEF" />
+              <stop offset="1" stopColor="white" />
+            </linearGradient>
+          </defs>
+        </svg>
       </div>
 
       {/* Mockup Cards in Background (Faded) */}
@@ -44,7 +151,7 @@ const Hero = () => {
         />
       </div>
 
-      <div className="max-w-7xl w-full mx-auto relative z-10 flex flex-col items-center pt-8">
+      <div className="max-w-7xl w-full mx-auto relative z-10 flex flex-col items-center pt-16">
         {/* --- Top Notification Bar --- */}
         <svg
           width="604"
@@ -60,7 +167,7 @@ const Hero = () => {
             height="42"
             rx="21"
             fill="white"
-            fill-opacity="0.06"
+            fillOpacity="0.06"
             stroke="url(#paint0_linear_128_459)"
           />
           <path
@@ -84,16 +191,16 @@ const Hero = () => {
           <path
             d="M559.636 38.7828H547.761"
             stroke="white"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
           <path
             d="M554.846 34.0135L559.635 38.7825L554.846 43.5523"
             stroke="white"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
           <rect
             x="10"
@@ -115,9 +222,9 @@ const Hero = () => {
               width="275"
               height="88"
               filterUnits="userSpaceOnUse"
-              color-interpolation-filters="sRGB"
+              colorInterpolationFilters="sRGB"
             >
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
+              <feFlood floodOpacity="0" result="BackgroundImageFix" />
               <feColorMatrix
                 in="SourceAlpha"
                 type="matrix"
@@ -157,10 +264,10 @@ const Hero = () => {
               y2="39"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stop-color="white" stop-opacity="0" />
-              <stop offset="0.389423" stop-color="#83CFEF" />
-              <stop offset="0.586081" stop-color="#83CFEF" />
-              <stop offset="1" stop-color="white" stop-opacity="0" />
+              <stop stopColor="white" stopOpacity="0" />
+              <stop offset="0.389423" stopColor="#83CFEF" />
+              <stop offset="0.586081" stopColor="#83CFEF" />
+              <stop offset="1" stopColor="white" stopOpacity="0" />
             </linearGradient>
             <linearGradient
               id="paint1_linear_128_459"
@@ -170,17 +277,16 @@ const Hero = () => {
               y2="52.5"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stop-color="#83CFEF" />
-              <stop offset="1" stop-color="#4A6F93" />
+              <stop stopColor="#83CFEF" />
+              <stop offset="1" stopColor="#4A6F93" />
             </linearGradient>
           </defs>
         </svg>
 
         {/* --- Main Heading & Subtext --- */}
-        <div className="text-center mb-12 max-w-auto">
+        <div className="text-center mb-12 max-w-4xl">
           <h1 className="text-4xl md:text-6xl lg:text-[72px] font-[600] xl:text-[55px] tracking-tight leading-[1.1] text-slate-900 flex flex-wrap justify-center items-center gap-x-4">
-            Get More Paid Members On
-            <svg
+            Discover How many subscribers your    <svg
               width="320"
               height="100"
               viewBox="0 0 320 100"
@@ -190,8 +296,8 @@ const Hero = () => {
               <path
                 d="M315.763 24.0336C277.414 10.8327 177.707 -9.98577 85.6696 12.3475C-29.3771 40.2642 -24.2411 85.7097 95.9416 95.4481C216.124 105.186 333.224 78.5681 315.763 51.3008C298.302 24.0336 233.588 22.735 205.854 19.4888"
                 stroke="url(#paint0_linear_104_399)"
-                stroke-width="5"
-                stroke-linecap="round"
+                strokeWidth="5"
+                strokeLinecap="round"
               />
               <path
                 d="M74.1108 52.5C74.1108 56.8619 73.284 60.5729 71.6304 63.6328C69.9897 66.6927 67.7502 69.0299 64.9116 70.6445C62.0861 72.2461 58.909 73.0468 55.3804 73.0468C51.8257 73.0468 48.6356 72.2396 45.8101 70.625C42.9845 69.0104 40.7515 66.6731 39.1108 63.6133C37.4702 60.5534 36.6499 56.8489 36.6499 52.5C36.6499 48.138 37.4702 44.4271 39.1108 41.3672C40.7515 38.3073 42.9845 35.9765 45.8101 34.375C48.6356 32.7604 51.8257 31.9531 55.3804 31.9531C58.909 31.9531 62.0861 32.7604 64.9116 34.375C67.7502 35.9765 69.9897 38.3073 71.6304 41.3672C73.284 44.4271 74.1108 48.138 74.1108 52.5ZM65.5366 52.5C65.5366 49.6744 65.1134 47.2916 64.2671 45.3515C63.4338 43.4114 62.2554 41.9401 60.7319 40.9375C59.2085 39.9349 57.4246 39.4336 55.3804 39.4336C53.3361 39.4336 51.5522 39.9349 50.0288 40.9375C48.5054 41.9401 47.3205 43.4114 46.4741 45.3515C45.6408 47.2916 45.2241 49.6744 45.2241 52.5C45.2241 55.3255 45.6408 57.7083 46.4741 59.6484C47.3205 61.5885 48.5054 63.0599 50.0288 64.0625C51.5522 65.0651 53.3361 65.5664 55.3804 65.5664C57.4246 65.5664 59.2085 65.0651 60.7319 64.0625C62.2554 63.0599 63.4338 61.5885 64.2671 59.6484C65.1134 57.7083 65.5366 55.3255 65.5366 52.5ZM88.5396 55.1562V72.5H80.2192V42.5H88.1489V47.7929H88.5005C89.1646 46.0481 90.2778 44.6679 91.8403 43.6523C93.4028 42.6237 95.2974 42.1093 97.5239 42.1093C99.6073 42.1093 101.424 42.5651 102.973 43.4765C104.523 44.388 105.727 45.6901 106.586 47.3828C107.446 49.0625 107.875 51.0677 107.875 53.3984V72.5H99.5552V54.8828C99.5682 53.0468 99.0994 51.6146 98.1489 50.5859C97.1984 49.5442 95.8898 49.0234 94.2231 49.0234C93.1034 49.0234 92.1138 49.2643 91.2544 49.7461C90.408 50.2278 89.744 50.931 89.2622 51.8554C88.7935 52.7669 88.5526 53.8672 88.5396 55.1562ZM122.753 32.5V72.5H114.433V32.5H122.753ZM134.555 83.75C133.5 83.75 132.511 83.6653 131.586 83.4961C130.675 83.3398 129.92 83.138 129.321 82.8906L131.196 76.6797C132.172 76.9791 133.051 77.1419 133.833 77.1679C134.627 77.194 135.31 77.0117 135.883 76.6211C136.469 76.2304 136.944 75.5664 137.309 74.6289L137.797 73.3593L127.036 42.5H135.786L141.997 64.5312H142.309L148.579 42.5H157.387L145.727 75.7422C145.167 77.3567 144.405 78.763 143.442 79.9609C142.491 81.1718 141.287 82.1028 139.829 82.7539C138.37 83.4179 136.612 83.75 134.555 83.75ZM161.801 72.5V32.5H188.286V39.4726H170.258V49.0039H186.528V55.9765H170.258V72.5H161.801ZM201.997 73.0664C200.083 73.0664 198.377 72.7343 196.879 72.0703C195.382 71.3932 194.197 70.3971 193.325 69.082C192.465 67.7539 192.036 66.1002 192.036 64.1211C192.036 62.4544 192.342 61.0547 192.954 59.9218C193.566 58.789 194.399 57.8776 195.454 57.1875C196.508 56.4974 197.706 55.9765 199.047 55.625C200.402 55.2734 201.821 55.026 203.305 54.8828C205.05 54.7005 206.456 54.5312 207.524 54.375C208.592 54.2057 209.366 53.9583 209.848 53.6328C210.33 53.3073 210.571 52.8255 210.571 52.1875V52.0703C210.571 50.8333 210.18 49.8763 209.399 49.1992C208.631 48.5221 207.537 48.1836 206.118 48.1836C204.62 48.1836 203.429 48.5156 202.543 49.1797C201.658 49.8307 201.072 50.651 200.786 51.6406L193.09 51.0156C193.481 49.1927 194.249 47.6172 195.395 46.289C196.541 44.9479 198.019 43.9192 199.829 43.2031C201.652 42.4739 203.761 42.1093 206.157 42.1093C207.823 42.1093 209.418 42.3047 210.942 42.6953C212.478 43.0859 213.839 43.6914 215.024 44.5117C216.222 45.332 217.166 46.3867 217.856 47.6758C218.546 48.9518 218.891 50.4817 218.891 52.2656V72.5H211V68.3398H210.766C210.284 69.2773 209.64 70.1041 208.833 70.8203C208.025 71.5234 207.055 72.0768 205.922 72.4804C204.79 72.8711 203.481 73.0664 201.997 73.0664ZM204.379 67.3242C205.603 67.3242 206.684 67.0833 207.622 66.6015C208.559 66.1067 209.295 65.4427 209.829 64.6093C210.362 63.776 210.629 62.832 210.629 61.7773V58.5937C210.369 58.763 210.011 58.9192 209.555 59.0625C209.112 59.1927 208.611 59.3164 208.051 59.4336C207.491 59.5377 206.931 59.6354 206.372 59.7265C205.812 59.8047 205.304 59.8763 204.848 59.9414C203.872 60.0846 203.019 60.3125 202.29 60.625C201.56 60.9375 200.994 61.3606 200.59 61.8945C200.187 62.4153 199.985 63.0664 199.985 63.8476C199.985 64.9804 200.395 65.8463 201.215 66.4453C202.049 67.0312 203.103 67.3242 204.379 67.3242ZM233.667 55.1562V72.5H225.346V42.5H233.276V47.7929H233.627C234.292 46.0481 235.405 44.6679 236.967 43.6523C238.53 42.6237 240.424 42.1093 242.651 42.1093C244.734 42.1093 246.551 42.5651 248.1 43.4765C249.65 44.388 250.854 45.6901 251.713 47.3828C252.573 49.0625 253.002 51.0677 253.002 53.3984V72.5H244.682V54.8828C244.695 53.0468 244.226 51.6146 243.276 50.5859C242.325 49.5442 241.017 49.0234 239.35 49.0234C238.23 49.0234 237.241 49.2643 236.381 49.7461C235.535 50.2278 234.871 50.931 234.389 51.8554C233.92 52.7669 233.68 53.8672 233.667 55.1562ZM284.521 51.0547L276.904 51.5234C276.774 50.8724 276.494 50.2864 276.064 49.7656C275.634 49.2317 275.068 48.8086 274.365 48.4961C273.675 48.1705 272.848 48.0078 271.884 48.0078C270.595 48.0078 269.508 48.2812 268.623 48.8281C267.737 49.3619 267.294 50.0781 267.294 50.9765C267.294 51.6927 267.581 52.2981 268.154 52.7929C268.727 53.2877 269.71 53.6849 271.103 53.9843L276.533 55.0781C279.449 55.6771 281.624 56.6406 283.056 57.9687C284.488 59.2968 285.205 61.0416 285.205 63.2031C285.205 65.1692 284.625 66.8945 283.466 68.3789C282.32 69.8633 280.745 71.0221 278.74 71.8554C276.748 72.6758 274.449 73.0859 271.845 73.0859C267.874 73.0859 264.71 72.2591 262.353 70.6054C260.009 68.9388 258.636 66.6731 258.232 63.8086L266.416 63.3789C266.663 64.5898 267.262 65.5143 268.212 66.1523C269.163 66.7773 270.38 67.0898 271.865 67.0898C273.323 67.0898 274.495 66.8099 275.38 66.25C276.279 65.6771 276.735 64.9414 276.748 64.0429C276.735 63.2877 276.416 62.6692 275.791 62.1875C275.166 61.6927 274.202 61.3151 272.9 61.0547L267.705 60.0195C264.775 59.4336 262.594 58.4179 261.162 56.9726C259.742 55.5273 259.033 53.6849 259.033 51.4453C259.033 49.5182 259.554 47.858 260.595 46.4648C261.65 45.0716 263.128 43.9974 265.029 43.2422C266.943 42.4869 269.182 42.1093 271.748 42.1093C275.537 42.1093 278.518 42.9101 280.693 44.5117C282.88 46.1132 284.156 48.2942 284.521 51.0547Z"
@@ -206,8 +312,8 @@ const Hero = () => {
                   y2="41.5"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#72B8DB" />
-                  <stop offset="1" stop-color="#83B6C2" />
+                  <stop stopColor="#72B8DB" />
+                  <stop offset="1" stopColor="#83B6C2" />
                 </linearGradient>
                 <linearGradient
                   id="paint1_linear_104_399"
@@ -217,17 +323,57 @@ const Hero = () => {
                   y2="52.5"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83CFEF" />
-                  <stop offset="1" stop-color="#4B7789" />
+                  <stop stopColor="#83CFEF" />
+                  <stop offset="1" stopColor="#4B7789" />
                 </linearGradient>
               </defs>
-            </svg>
+            </svg>   could be missing.
+          
           </h1>
 
           {/* Logos Row */}
-          <div className="flex flex-wrap justify-center items-center gap-6 md:gap-10 mt-12 mb-8 opacity-60"></div>
+          {/* <div className="flex flex-wrap justify-center items-center gap-6 md:gap-10 mt-3 mb-8 opacity-60">
+            <div className="opacity-40">
+              {" "}
+              <svg
+                width="41"
+                height="41"
+                viewBox="0 0 41 41"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21.9948 0C23.1799 0.212987 24.3865 0.351429 25.5503 0.638961C33.5794 2.61974 39.6654 9.41403 40.7971 17.614C42.3026 28.519 35.1917 38.4868 24.3544 40.6486C23.575 40.8083 22.7742 40.8935 21.9841 41.0107C18.3539 41.0107 14.7237 41.0107 11.0935 41.0107C11.0935 34.1418 11.0935 27.273 11.1042 20.4148C11.1042 19.9569 11.1469 19.4883 11.2216 19.041C11.9263 14.4299 16.1438 10.9475 20.7669 11.1286C25.6464 11.3309 29.5648 15.0901 29.8745 19.8823C30.3336 26.9961 23.0732 31.9907 16.5708 29.0301C16.432 28.9662 16.2932 28.913 16.0904 28.8384C16.0904 31.0216 16.0797 33.1301 16.1117 35.2387C16.1117 35.3665 16.3573 35.5582 16.5174 35.6008C18.5995 36.1971 20.7242 36.3143 22.8596 35.9735C31.8924 34.5252 37.7221 25.9738 35.7682 17.0922C33.9638 8.87091 25.7211 3.49299 17.5104 5.16494C10.0792 6.65584 4.8901 12.9816 4.86875 20.5639C4.85807 27.1984 4.86875 33.833 4.86875 40.4675C4.86875 40.6486 4.8901 40.819 4.91146 41C3.27786 41 1.63359 41 0 41C0 33.652 0 26.3039 0 18.9558C0.0640625 18.5405 0.138802 18.1252 0.192188 17.6992C1.32396 9.42468 7.37786 2.65169 15.5031 0.628312C16.6562 0.340779 17.8414 0.202338 19.0052 0C19.9982 0 21.0018 0 21.9948 0Z"
+                  fill="#E6461A"
+                />
+              </svg>
+            </div>
+            <div className="opacity-40">
+              {" "}
+              <svg
+                width="47"
+                height="40"
+                viewBox="0 0 47 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.1826 0C8.50076 0.11807 5.7764 0.998472 3.7642 2.89769C1.43669 5.00607 0.338076 8.20428 0 11.3146V12.3029C0.12678 14.9746 1.23523 17.5383 3.03612 19.4443C8.46482 25.1588 13.9488 30.816 19.4296 36.4732C20.46 37.5257 21.4124 38.6929 22.6704 39.4688H23.6066C24.9914 38.9729 25.8431 37.6575 26.8865 36.6758C30.9207 32.4051 35.1306 28.3132 39.0672 23.948L27.2541 11.6451C28.5869 10.2587 29.9066 8.85524 31.2622 7.49576C32.3642 6.3623 33.9017 5.70781 35.4621 5.83937C38.6315 5.88321 41.2548 9.24656 40.6729 12.4783C40.3316 15.2849 37.7864 16.8094 36.1968 18.8301L40.1881 22.7778C41.5177 21.6444 42.763 20.2536 43.8942 18.9077C47.0507 15.0485 47.2104 8.98017 44.3238 4.91185C42.4351 2.05458 39.2395 0.279992 35.9335 0H34.2949C31.8471 0.28674 29.4355 1.24829 27.6151 3.00246C22.1376 8.54495 16.777 14.212 11.2931 19.7477C10.022 18.449 8.76055 17.1435 7.49602 15.838C6.15673 14.4549 5.4451 12.4041 5.83844 10.4577C6.37481 7.5667 9.24486 5.39412 12.0697 5.87989C14.7938 6.18013 16.2566 8.89209 18.2201 10.5214L22.1666 6.63199C19.7123 3.38003 16.3999 0.242886 12.2097 0H11.1826ZM23.3038 18.1762C25.9714 18.2058 28.532 20.4001 28.8079 23.219C29.3378 26.7206 26.1193 30.165 22.7223 29.6859C19.4066 29.5645 16.9849 25.7994 17.8139 22.5474C18.2917 20.4053 20.0698 18.6684 22.16 18.3007C22.5391 18.2122 22.9227 18.1719 23.3038 18.1762ZM23.2443 20.1889C22.2943 20.1889 21.3833 20.5805 20.7116 21.2776C20.0398 21.9746 19.6625 22.9201 19.6625 23.9059C19.6625 24.8917 20.0398 25.8371 20.7116 26.5341C21.3833 27.2312 22.2943 27.6228 23.2443 27.6229C24.1942 27.6228 25.1053 27.2312 25.777 26.5341C26.4487 25.8371 26.8261 24.8917 26.8261 23.9059C26.8261 23.3516 26.7067 22.8044 26.4766 22.3043C26.2196 22.4935 25.9126 22.5957 25.5976 22.5969C25.3968 22.5969 25.1979 22.5558 25.0124 22.4761C24.8269 22.3964 24.6583 22.2795 24.5163 22.1322C24.3744 21.9848 24.2617 21.8099 24.1849 21.6174C24.1081 21.4249 24.0685 21.2185 24.0686 21.0101C24.0707 20.7744 24.1234 20.5421 24.2229 20.3302C23.9045 20.2364 23.5752 20.1888 23.2443 20.1889Z"
+                  fill="#2799F6"
+                />
+              </svg>
+            </div>
 
-          <p className="text-lg xl:text-[20px] md:text-xl text-black font-medium max-w-2xl mx-auto">
+            <img src={logo5} className="w-14 h-14" alt="" />
+
+            <img src={logo3} className="w-14 h-10" alt="" />
+
+            <img src={logo2} className="w-10 h-10" alt="" />
+            <img src={logo6} className="w-14 h-14" alt="" />
+            <img src={logo4} className="w-24 h-16 opacity-40" alt="" />
+          </div> */}
+
+          <p className="text-lg xl:text-[20px] md:text-xl pt-2 text-black font-medium max-w-2xl mx-auto">
             AI-Powered analysis to reveal your hidden revenue potential.
           </p>
         </div>
@@ -242,7 +388,7 @@ const Hero = () => {
             />
           </div>
 
-          <button className="group relative flex h-[50px] w-[249px] flex-none items-center justify-end gap-[21px] rounded-[12px] bg-gradient-to-b from-[#4578A5] to-[#83B6C2] py-[8px] pl-[30px] pr-[8px] shadow-[0px_42px_107px_rgba(131,207,239,0.34),0px_34px_32.25px_rgba(131,207,239,0.28),0px_10px_13px_rgba(131,207,239,0.22),0px_3px_4.8px_rgba(131,207,239,0.15),inset_0px_1px_18px_2px_#83CFEF,inset_0px_1px_4px_2px_#FFEDDB] transition-all duration-300 hover:scale-105 active:scale-95">
+          <button className="group relative flex h-[50px] w-[249px] flex-none items-center justify-end gap-[21px] rounded-[12px] bg-gradient-to-b from-[#4578A5] to-[#83B6C2] py-[8px] pl-[30px] pr-[8px] shadow-[0px_42px_107px_rgba(131,207,239,0.34),0px_34px_32.25px_rgba(131,207,239,0.28),0px_10px_13px_rgba(131,207,239,0.22),0px_3px_4.8px_rgba(131,207,239,0.15),inset_0px_1px_18px_2px_#83CFEF,inset_0px_1px_4px_2px_#FFEDDB] transition-all duration-300 hover:scale-105 active:scale-95 xl:mt-2">
             {/* Inner Background Effects (Ellipses & Blurs) */}
             {/* Is container par overflow-hidden hai taake blurs button ke rounded corners ke andar hi rahein */}
             <div className="absolute inset-0 z-0 overflow-hidden rounded-[12px]">
@@ -260,7 +406,7 @@ const Hero = () => {
             {/* Icon Container (Frame 409) */}
             <div className="relative z-10 flex h-[34px] w-[34px] flex-none items-center justify-center rounded-[5px] bg-[#E9E9E9] shadow-[inset_0px_-1px_1px_#FFFFFF,inset_0px_4px_4px_rgba(74,111,147,0.25),inset_0px_1px_1px_rgba(74,111,147,0.6)]">
               {/* The Orange blurred dot inside the icon container (Rectangle 34626332) */}
-              <div className="absolute left-[6px] top-[7px] h-[16px] w-[16px] rounded-full bg-[#F95501] opacity-80 mix-blend-multiply blur-[2.5px]"></div>
+              {/* <div className="absolute left-[6px] top-[7px] h-[16px] w-[16px] rounded-full bg-[#F95501] opacity-80 mix-blend-multiply blur-[2.5px]"></div> */}
 
               {/* Search/Favorite SVG Icon */}
               <svg
@@ -288,37 +434,105 @@ const Hero = () => {
         </div>
 
         {/* --- Social Proof & Checkmarks --- */}
-        <div className="mt-16 flex flex-col items-center gap-10 w-full mb-12">
+        <div className="mt-16 flex flex-col items-center gap-10 w-full mb-0">
           {/* Avatar stack and trust text */}
           <div className="flex flex-col md:flex-row items-center gap-4">
-            <div className="flex -space-x-3">
+            <div className="flex -space-x-2">
               {[1, 2, 3].map((i) => (
                 <img
                   key={i}
                   src={`https://i.pravatar.cc/100?img=${i + 10}`}
                   alt="avatar"
-                  className="w-9 h-9 rounded-full border-2 border-white object-cover"
+                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
               ))}
             </div>
             <div className="flex items-center gap-2">
               <div className="flex items-center gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <FontAwesomeIcon
-                    key={i}
-                    icon={faStar}
-                    className="text-amber-400 text-[10px]"
-                  />
-                ))}
+                <svg
+                  width="77"
+                  height="13"
+                  viewBox="0 0 77 13"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clipPath="url(#clip0_65_1057)">
+                    <path
+                      d="M5.77753 1.10958L4.32264 4.05946L1.06752 4.53403C0.483778 4.61869 0.249837 5.33834 0.673159 5.75052L3.02816 8.04537L2.47116 11.2871C2.3709 11.8731 2.98806 12.312 3.50496 12.038L6.41697 10.5073L9.32898 12.038C9.84587 12.3098 10.463 11.8731 10.3628 11.2871L9.80577 8.04537L12.1608 5.75052C12.5841 5.33834 12.3502 4.61869 11.7664 4.53403L8.5113 4.05946L7.05641 1.10958C6.79573 0.583765 6.04043 0.577081 5.77753 1.10958Z"
+                      fill="#FFB547"
+                    />
+                  </g>
+                  <g clipPath="url(#clip1_65_1057)">
+                    <path
+                      d="M21.8195 1.10958L20.3646 4.05946L17.1095 4.53403C16.5258 4.61869 16.2918 5.33834 16.7152 5.75052L19.0702 8.04537L18.5132 11.2871C18.4129 11.8731 19.0301 12.312 19.547 12.038L22.459 10.5073L25.371 12.038C25.8879 12.3098 26.505 11.8731 26.4048 11.2871L25.8478 8.04537L28.2028 5.75052C28.6261 5.33834 28.3921 4.61869 27.8084 4.53403L24.5533 4.05946L23.0984 1.10958C22.8377 0.583765 22.0824 0.577081 21.8195 1.10958Z"
+                      fill="#FFB547"
+                    />
+                  </g>
+                  <g clipPath="url(#clip2_65_1057)">
+                    <path
+                      d="M37.8605 1.10958L36.4056 4.05946L33.1505 4.53403C32.5668 4.61869 32.3328 5.33834 32.7562 5.75052L35.1112 8.04537L34.5542 11.2871C34.4539 11.8731 35.0711 12.312 35.588 12.038L38.5 10.5073L41.412 12.038C41.9289 12.3098 42.546 11.8731 42.4458 11.2871L41.8888 8.04537L44.2438 5.75052C44.6671 5.33834 44.4332 4.61869 43.8494 4.53403L40.5943 4.05946L39.1394 1.10958C38.8787 0.583765 38.1234 0.577081 37.8605 1.10958Z"
+                      fill="#FFB547"
+                    />
+                  </g>
+                  <g clipPath="url(#clip3_65_1057)">
+                    <path
+                      d="M53.9025 1.10958L52.4476 4.05946L49.1925 4.53403C48.6088 4.61869 48.3748 5.33834 48.7982 5.75052L51.1532 8.04537L50.5962 11.2871C50.4959 11.8731 51.1131 12.312 51.63 12.038L54.542 10.5073L57.454 12.038C57.9709 12.3098 58.588 11.8731 58.4878 11.2871L57.9308 8.04537L60.2858 5.75052C60.7091 5.33834 60.4752 4.61869 59.8914 4.53403L56.6363 4.05946L55.1814 1.10958C54.9207 0.583765 54.1654 0.577081 53.9025 1.10958Z"
+                      fill="#FFB547"
+                    />
+                  </g>
+                  <g clipPath="url(#clip4_65_1057)">
+                    <path
+                      d="M76.3432 4.39372L72.8387 3.8835L71.2726 0.713713C71.1318 0.43047 70.8572 0.287292 70.5826 0.287292C70.3096 0.287292 70.0369 0.428555 69.8956 0.713713L68.3291 3.88326L64.8243 4.393C64.1958 4.48398 63.944 5.2571 64.3996 5.70004L66.9349 8.16615L66.3349 11.6493C66.2496 12.1469 66.6469 12.546 67.0917 12.546C67.2097 12.546 67.3311 12.518 67.4477 12.4562L70.583 10.8118L73.7181 12.4567C73.8345 12.5177 73.9556 12.5455 74.0732 12.5455C74.5185 12.5455 74.9165 12.1478 74.8312 11.6501L74.2319 8.16662L76.7677 5.701C77.2236 5.25805 76.9717 4.4847 76.3432 4.39372ZM73.4284 7.34347L72.9946 7.76534L73.097 8.36104L73.5644 11.0773L71.1191 9.79426L70.5833 9.51317L70.584 1.91875L71.8058 4.3918L72.0735 4.93363L72.6723 5.02078L75.4073 5.41895L73.4284 7.34347Z"
+                      fill="#FFB547"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_65_1057">
+                      <rect width="12.8333" height="12.8333" fill="white" />
+                    </clipPath>
+                    <clipPath id="clip1_65_1057">
+                      <rect
+                        width="12.8333"
+                        height="12.8333"
+                        fill="white"
+                        transform="translate(16.042)"
+                      />
+                    </clipPath>
+                    <clipPath id="clip2_65_1057">
+                      <rect
+                        width="12.8333"
+                        height="12.8333"
+                        fill="white"
+                        transform="translate(32.083)"
+                      />
+                    </clipPath>
+                    <clipPath id="clip3_65_1057">
+                      <rect
+                        width="12.8333"
+                        height="12.8333"
+                        fill="white"
+                        transform="translate(48.125)"
+                      />
+                    </clipPath>
+                    <clipPath id="clip4_65_1057">
+                      <rect
+                        width="12.8333"
+                        height="12.8333"
+                        fill="white"
+                        transform="translate(64.167)"
+                      />
+                    </clipPath>
+                  </defs>
+                </svg>
               </div>
-              <span className="text-[12px] font-bold text-black tracking-wider">
+              <span className="text-[11px] font-bold text-black tracking-wider">
                 TRUSTED MORE THAN 2 MILLION+ USERS
               </span>
             </div>
           </div>
 
           {/* Checkmarks */}
-          <div className="flex flex-wrap justify-center gap-8 md:gap-16 pt-5 w-full max-w-4xl">
+          <div className="flex flex-wrap justify-center gap-8 md:gap-16 pb-4 w-full max-w-4xl">
             <svg
               width="546"
               height="29"
@@ -329,7 +543,7 @@ const Hero = () => {
               <path
                 d="M11.6334 25.933C17.0703 25.933 21.4778 21.5255 21.4778 16.0886C21.4778 10.6517 17.0703 6.2442 11.6334 6.2442C6.19654 6.2442 1.78906 10.6517 1.78906 16.0886C1.78906 21.5255 6.19654 25.933 11.6334 25.933Z"
                 fill="url(#paint0_linear_65_1035)"
-                fill-opacity="0.2"
+                fillOpacity="0.2"
               />
               <path
                 d="M11.7483 23.6976L11.6235 23.4848C9.71617 20.2352 4.64775 13.3388 4.59655 13.2696L4.52344 13.1703L6.25022 11.4637L11.7163 15.2805C15.1578 10.8146 18.3686 7.74715 20.463 5.95589C22.754 3.99644 24.2453 3.09437 24.2604 3.08573L24.2943 3.06543H27.2234L26.9436 3.31461C19.7478 9.72394 11.9482 23.3464 11.8705 23.4832L11.7483 23.6976Z"
@@ -342,7 +556,7 @@ const Hero = () => {
               <path
                 d="M202.633 25.933C208.07 25.933 212.478 21.5255 212.478 16.0886C212.478 10.6517 208.07 6.2442 202.633 6.2442C197.197 6.2442 192.789 10.6517 192.789 16.0886C192.789 21.5255 197.197 25.933 202.633 25.933Z"
                 fill="url(#paint2_linear_65_1035)"
-                fill-opacity="0.2"
+                fillOpacity="0.2"
               />
               <path
                 d="M202.748 23.6976L202.623 23.4848C200.716 20.2352 195.648 13.3388 195.597 13.2696L195.523 13.1703L197.25 11.4637L202.716 15.2805C206.158 10.8146 209.369 7.74715 211.463 5.95589C213.754 3.99644 215.245 3.09437 215.26 3.08573L215.294 3.06543H218.223L217.944 3.31461C210.748 9.72394 202.948 23.3464 202.871 23.4832L202.748 23.6976Z"
@@ -355,7 +569,7 @@ const Hero = () => {
               <path
                 d="M419.633 25.933C425.07 25.933 429.478 21.5255 429.478 16.0886C429.478 10.6517 425.07 6.2442 419.633 6.2442C414.197 6.2442 409.789 10.6517 409.789 16.0886C409.789 21.5255 414.197 25.933 419.633 25.933Z"
                 fill="url(#paint4_linear_65_1035)"
-                fill-opacity="0.2"
+                fillOpacity="0.2"
               />
               <path
                 d="M419.748 23.6976L419.623 23.4848C417.716 20.2352 412.648 13.3388 412.597 13.2696L412.523 13.1703L414.25 11.4637L419.716 15.2805C423.158 10.8146 426.369 7.74715 428.463 5.95589C430.754 3.99644 432.245 3.09437 432.26 3.08573L432.294 3.06543H435.223L434.944 3.31461C427.748 9.72394 419.948 23.3464 419.871 23.4832L419.748 23.6976Z"
@@ -374,8 +588,8 @@ const Hero = () => {
                   y2="25.8036"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83B6C2" />
-                  <stop offset="1" stop-color="#83CFEF" />
+                  <stop stopColor="#83B6C2" />
+                  <stop offset="1" stopColor="#83CFEF" />
                 </linearGradient>
                 <linearGradient
                   id="paint1_linear_65_1035"
@@ -385,8 +599,8 @@ const Hero = () => {
                   y2="11.5478"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83CFEF" />
-                  <stop offset="1" stop-color="#83B6C2" />
+                  <stop stopColor="#83CFEF" />
+                  <stop offset="1" stopColor="#83B6C2" />
                 </linearGradient>
                 <linearGradient
                   id="paint2_linear_65_1035"
@@ -396,8 +610,8 @@ const Hero = () => {
                   y2="25.8036"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83B6C2" />
-                  <stop offset="1" stop-color="#83CFEF" />
+                  <stop stopColor="#83B6C2" />
+                  <stop offset="1" stopColor="#83CFEF" />
                 </linearGradient>
                 <linearGradient
                   id="paint3_linear_65_1035"
@@ -407,8 +621,8 @@ const Hero = () => {
                   y2="11.5478"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83CFEF" />
-                  <stop offset="1" stop-color="#83B6C2" />
+                  <stop stopColor="#83CFEF" />
+                  <stop offset="1" stopColor="#83B6C2" />
                 </linearGradient>
                 <linearGradient
                   id="paint4_linear_65_1035"
@@ -418,8 +632,8 @@ const Hero = () => {
                   y2="25.8036"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83B6C2" />
-                  <stop offset="1" stop-color="#83CFEF" />
+                  <stop stopColor="#83B6C2" />
+                  <stop offset="1" stopColor="#83CFEF" />
                 </linearGradient>
                 <linearGradient
                   id="paint5_linear_65_1035"
@@ -429,64 +643,131 @@ const Hero = () => {
                   y2="11.5478"
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stop-color="#83CFEF" />
-                  <stop offset="1" stop-color="#83B6C2" />
+                  <stop stopColor="#83CFEF" />
+                  <stop offset="1" stopColor="#83B6C2" />
                 </linearGradient>
               </defs>
             </svg>
           </div>
-            <div className="w-full h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-slate-800 to-transparent mb-3"></div>
+          <div className="w-full h-px bg-gradient-to-r from-transparent via-gray-200 dark:via-slate-800 to-transparent mb-3"></div>
 
-        {/* Text */}
-        <p className="text-center text-[13px] md:text-[14px] xl:text-[16px] font-medium text-black dark:text-gray-400 mb-3">
-          We help you increase your number of paying members on:
-        </p>
+          {/* Text */}
+          <p className="text-center text-[13px] md:text-[14px] xl:text-[16px] font-medium text-slate-700 dark:text-gray-400">
+            We help you increase your number of paying members on:
+          </p>
 
-        {/* Logos Container */}
-        <div className="flex flex-wrap justify-center items-center gap-10 md:gap-16 lg:gap-20">
-          
-          {/* 1. OnlyFans Logo (Approximated with SVG) */}
-          <div className="flex items-center hover:scale-105 transition-transform cursor-pointer">
-           <svg width="70" height="46" viewBox="0 0 70 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M23.2891 0C26.3398 0 29.3719 0.593557 32.1837 1.74945C35.0138 2.90533 37.5682 4.59782 39.7367 6.73134C41.9053 8.8667 43.6144 11.4008 44.7905 14.1904C45.9483 16.98 46.5547 19.968 46.5547 22.9855C46.5547 32.284 40.8762 40.6638 32.1837 44.2215C23.4912 47.7792 13.4755 45.8129 6.82287 39.2396C0.170276 32.6645 -1.83285 22.7796 1.7691 14.1904C5.37106 5.60116 13.8615 0 23.2891 0ZM23.2891 29.8804C24.1896 29.8822 25.1084 29.704 25.9537 29.3585C26.7991 29.013 27.5709 28.504 28.2141 27.8645C28.8757 27.2232 29.3904 26.4623 29.7396 25.6262C30.0887 24.7882 30.2723 23.8914 30.254 22.9855C30.254 20.1959 28.5633 17.6819 25.9537 16.6143C23.3442 15.5466 20.3486 16.1365 18.3455 18.1083C16.3424 20.082 15.7544 23.0479 16.8387 25.6243C17.9045 28.2007 20.459 29.8804 23.2891 29.8804Z" fill="#00AEEF"/>
-<path d="M49.4409 17.2391C55.3584 18.9206 62.3419 17.2391 62.3419 17.2391C60.302 25.9735 53.8883 31.4443 44.6261 32.1095C43.7256 34.1585 42.531 36.066 41.0792 37.775C39.6457 39.4822 37.9367 40.9725 36.0622 42.1982C34.1693 43.424 32.1111 44.3703 29.9426 45.0098C27.7925 45.6493 25.5321 45.9728 23.29 45.9709L30.2549 24.055C37.4404 1.52715 41.116 0 58.1518 0H69.8397C67.8734 8.50653 61.1289 15.0027 49.4409 17.2391Z" fill="#008CCF"/>
-</svg>
+          {/* Logos Container */}
+          <div className="flex flex-wrap justify-center items-center gap-10 xl:gap-8 mb-8 md:gap-16 lg:gap-20">
+            {/* 1. OnlyFans Logo (Approximated with SVG) */}
+            <div className="flex items-center hover:scale-105 transition-transform cursor-pointer">
+              <svg
+                width="70"
+                height="46"
+                viewBox="0 0 70 46"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M23.2891 0C26.3398 0 29.3719 0.593557 32.1837 1.74945C35.0138 2.90533 37.5682 4.59782 39.7367 6.73134C41.9053 8.8667 43.6144 11.4008 44.7905 14.1904C45.9483 16.98 46.5547 19.968 46.5547 22.9855C46.5547 32.284 40.8762 40.6638 32.1837 44.2215C23.4912 47.7792 13.4755 45.8129 6.82287 39.2396C0.170276 32.6645 -1.83285 22.7796 1.7691 14.1904C5.37106 5.60116 13.8615 0 23.2891 0ZM23.2891 29.8804C24.1896 29.8822 25.1084 29.704 25.9537 29.3585C26.7991 29.013 27.5709 28.504 28.2141 27.8645C28.8757 27.2232 29.3904 26.4623 29.7396 25.6262C30.0887 24.7882 30.2723 23.8914 30.254 22.9855C30.254 20.1959 28.5633 17.6819 25.9537 16.6143C23.3442 15.5466 20.3486 16.1365 18.3455 18.1083C16.3424 20.082 15.7544 23.0479 16.8387 25.6243C17.9045 28.2007 20.459 29.8804 23.2891 29.8804Z"
+                  fill="#00AEEF"
+                />
+                <path
+                  d="M49.4409 17.2391C55.3584 18.9206 62.3419 17.2391 62.3419 17.2391C60.302 25.9735 53.8883 31.4443 44.6261 32.1095C43.7256 34.1585 42.531 36.066 41.0792 37.775C39.6457 39.4822 37.9367 40.9725 36.0622 42.1982C34.1693 43.424 32.1111 44.3703 29.9426 45.0098C27.7925 45.6493 25.5321 45.9728 23.29 45.9709L30.2549 24.055C37.4404 1.52715 41.116 0 58.1518 0H69.8397C67.8734 8.50653 61.1289 15.0027 49.4409 17.2391Z"
+                  fill="#008CCF"
+                />
+              </svg>
+            </div>
 
+            {/* 2. LogoIpsum */}
+            <div className="flex items-center hover:scale-105 transition-transform cursor-pointer text-[#94a3b8] dark:text-gray-400">
+              <svg
+                width="197"
+                height="40"
+                viewBox="0 0 197 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M29.5537 17.5213C29.0034 18.0922 28.5818 18.7813 28.3192 19.5393C28.0566 20.2974 27.9595 21.1058 28.0345 21.9071L28.0084 21.8802C28.0856 22.8232 27.9623 23.7723 27.647 24.6612C27.3318 25.5501 26.8322 26.3574 26.183 27.0267C25.5339 27.6959 24.7509 28.2111 23.8888 28.5362C23.0266 28.8612 22.106 28.9883 21.1913 28.9087L21.2174 28.9357C20.1233 28.8307 19.0243 29.0761 18.0704 29.6387C17.1164 30.2012 16.3541 31.0535 15.8871 32.0791C15.4201 33.1047 15.2713 34.2539 15.4611 35.3699C15.6508 36.4859 16.1697 37.5144 16.9471 38.3153C17.7245 39.116 18.7226 39.6502 19.8052 39.8448C20.8878 40.0393 22.0023 39.8848 22.9966 39.4025C23.991 38.9201 24.8168 38.1332 25.3616 37.1493C25.9063 36.1652 26.1434 35.032 26.0405 33.9039L26.0682 33.9309C25.991 32.9877 26.1143 32.0386 26.4296 31.1497C26.7448 30.2608 27.2445 29.4536 27.8936 28.7844C28.5428 28.1151 29.3256 27.6 30.1878 27.2749C31.0499 26.9498 31.9705 26.8226 32.8853 26.9023L32.8577 26.8753C33.7514 26.9582 34.6511 26.8071 35.4732 26.436C36.2953 26.0649 37.0133 25.4859 37.5605 24.7526C38.1077 24.0194 38.4666 23.1555 38.6039 22.2411C38.7412 21.3267 38.6522 20.3914 38.3455 19.5218C38.0388 18.6523 37.5242 17.8766 36.8492 17.2668C36.1743 16.657 35.361 16.2326 34.4847 16.0331C33.6084 15.8335 32.6974 15.8653 31.8361 16.1255C30.9749 16.3857 30.1914 16.8657 29.5581 17.5213H29.5537Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M18.8423 25.4064L18.8147 25.3795C19.5922 25.4602 20.3773 25.3619 21.1134 25.0914C21.8494 24.8211 22.518 24.3854 23.0708 23.8159C23.6235 23.2465 24.0466 22.5574 24.3094 21.7988C24.5722 21.0401 24.6683 20.2306 24.5905 19.429L24.6181 19.4559C24.5409 18.5129 24.6643 17.5637 24.9795 16.6749C25.2948 15.786 25.7944 14.9787 26.4436 14.3094C27.0926 13.6401 27.8756 13.125 28.7377 12.7999C29.5999 12.4749 30.5205 12.3477 31.4352 12.4273L31.4076 12.4004C32.5018 12.5063 33.6012 12.2616 34.5557 11.6998C35.5101 11.1379 36.2732 10.2861 36.7409 9.26057C37.2085 8.23508 37.358 7.08581 37.1689 5.96951C36.9798 4.85322 36.4612 3.82426 35.6841 3.02296C34.9068 2.22167 33.9089 1.68707 32.8262 1.49207C31.7435 1.29707 30.6288 1.45117 29.6342 1.93334C28.6395 2.41552 27.8133 3.20231 27.2684 4.18638C26.7234 5.17045 26.4861 6.3039 26.5889 7.43214L26.5628 7.40368C26.6402 8.34685 26.5171 9.2961 26.2018 10.1851C25.8867 11.0741 25.3869 11.8815 24.7378 12.5507C24.0887 13.2202 23.3056 13.7353 22.4434 14.0603C21.5811 14.3852 20.6604 14.5122 19.7456 14.4322L19.7718 14.4607C18.9943 14.38 18.2091 14.4783 17.4731 14.7488C16.737 15.0191 16.0684 15.4549 15.5157 16.0244C14.963 16.5938 14.5398 17.2828 14.277 18.0415C14.0142 18.8002 13.9182 19.6096 13.996 20.4113L13.9698 20.3843C14.0468 21.3274 13.9232 22.2763 13.6079 23.1651C13.2925 24.0539 12.7929 24.861 12.1438 25.5302C11.4948 26.1995 10.7119 26.7146 9.84989 27.0397C8.98786 27.3649 8.06741 27.4923 7.15274 27.4129L7.17888 27.4398C6.08459 27.3339 4.98526 27.5786 4.0308 28.1405C3.07634 28.7024 2.31323 29.5542 1.84557 30.5797C1.3779 31.6052 1.22844 32.7544 1.41758 33.8708C1.6067 34.987 2.12522 36.016 2.9024 36.8173C3.67958 37.6186 4.67758 38.1532 5.76027 38.3482C6.84297 38.5431 7.95767 38.3891 8.9523 37.9069C9.94693 37.4248 10.7731 36.638 11.318 35.6539C11.8631 34.6698 12.1003 33.5364 11.9976 32.4081L12.0252 32.435C11.948 31.492 12.0713 30.5428 12.3866 29.654C12.7019 28.7651 13.2016 27.9578 13.8506 27.2885C14.4998 26.6193 15.2827 26.1041 16.1448 25.779C17.007 25.454 17.9276 25.3269 18.8423 25.4064Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M9.10576 22.402C9.65622 21.8312 10.0777 21.1421 10.34 20.384C10.6023 19.6258 10.6991 18.8174 10.6234 18.0162L10.651 18.0431C10.5737 17.0997 10.6971 16.1504 11.0125 15.2612C11.328 14.3721 11.828 13.5647 12.4774 12.8953C13.1268 12.226 13.9101 11.711 14.7726 11.3861C15.6352 11.0613 16.556 10.9345 17.471 11.0145L17.4434 10.9876C18.5373 11.0932 19.6362 10.8485 20.5902 10.2866C21.5443 9.72472 22.307 8.87313 22.7744 7.84796C23.2417 6.82279 23.391 5.67394 23.2019 4.55805C23.0128 3.44218 22.4944 2.41362 21.7175 1.61261C20.9406 0.811616 19.9431 0.27718 18.8607 0.0821871C17.7784 -0.112804 16.6642 0.041141 15.6698 0.523026C14.6755 1.00491 13.8496 1.79128 13.3045 2.7749C12.7596 3.75851 12.5222 4.8915 12.6246 6.01935L12.5985 5.9924C12.6757 6.93551 12.5524 7.88464 12.2371 8.77353C11.9219 9.66242 11.4223 10.4697 10.7731 11.1389C10.124 11.8082 9.34103 12.3233 8.47888 12.6484C7.61675 12.9735 6.69618 13.1007 5.78145 13.021L5.80759 13.0479C4.9138 12.9653 4.01425 13.1166 3.19228 13.4879C2.3703 13.8591 1.6525 14.4382 1.10541 15.1716C0.558312 15.905 0.199616 16.7689 0.0625543 17.6832C-0.074507 18.5976 0.0145027 19.5329 0.321337 20.4023C0.628165 21.2717 1.1429 22.0473 1.81783 22.657C2.49276 23.2668 3.30604 23.691 4.18233 23.8905C5.05861 24.0899 5.96953 24.058 6.83069 23.7978C7.69185 23.5376 8.47538 23.0575 9.10867 22.402H9.10576Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M54.0938 7.46564H58.4071V29.107H54.0938V7.46564Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M60.8508 21.6982C60.8447 20.143 61.2865 18.6209 62.1201 17.3248C62.9538 16.0287 64.1418 15.0167 65.5336 14.4173C66.9255 13.8177 68.4586 13.6577 69.9389 13.9573C71.419 14.2569 72.7797 15.0026 73.8484 16.1002C74.9172 17.1976 75.646 18.5975 75.9425 20.1224C76.239 21.6473 76.0899 23.2286 75.514 24.666C74.9381 26.1035 73.9615 27.3324 72.7077 28.1971C71.4539 29.0618 69.9794 29.5234 68.471 29.5234C67.4697 29.5352 66.4761 29.3411 65.5485 28.9523C64.6208 28.5637 63.7776 27.9882 63.068 27.2596C62.3586 26.5311 61.7971 25.664 61.4163 24.7091C61.0356 23.7542 60.8433 22.7306 60.8508 21.6982ZM71.7779 21.6982C71.7599 21.0279 71.5506 20.3778 71.1762 19.8294C70.8019 19.281 70.2791 18.8585 69.6732 18.6148C69.0672 18.371 68.405 18.3169 67.7693 18.4591C67.1337 18.6013 66.5527 18.9336 66.0993 19.4142C65.6457 19.895 65.3398 20.5029 65.2194 21.1619C65.0992 21.821 65.1701 22.502 65.4232 23.1198C65.6762 23.7375 66.1003 24.2647 66.6425 24.6353C67.1845 25.0059 67.8206 25.2036 68.471 25.2035C68.9164 25.2158 69.3595 25.1328 69.7722 24.9597C70.1851 24.7866 70.5586 24.5271 70.8692 24.1978C71.18 23.8685 71.4211 23.4764 71.5775 23.0461C71.7339 22.616 71.8021 22.157 71.7779 21.6982Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M93.28 14.2848V28.36C93.28 33.3403 89.5128 35.4456 85.6889 35.4456C84.3424 35.5495 82.9944 35.2691 81.7923 34.6352C80.5904 34.0012 79.5809 33.0383 78.8746 31.8519L82.5547 29.6583C82.8516 30.2766 83.3246 30.7869 83.9104 31.1205C84.4961 31.4542 85.1668 31.5955 85.8326 31.5255C86.2582 31.5863 86.6915 31.5476 87.1005 31.4124C87.5096 31.2773 87.884 31.0489 88.1959 30.7444C88.5078 30.4399 88.7495 30.0669 88.9027 29.6532C89.056 29.2395 89.1171 28.7954 89.0814 28.354V26.999C88.5763 27.6361 87.9335 28.1424 87.2043 28.4771C86.4752 28.8117 85.68 28.9655 84.8829 28.926C82.9859 28.8644 81.1865 28.0441 79.8659 26.6387C78.5451 25.2335 77.8066 23.3534 77.8066 21.3966C77.8066 19.4398 78.5451 17.5597 79.8659 16.1544C81.1865 14.7491 82.9859 13.9288 84.8829 13.8671C85.68 13.8277 86.4752 13.9815 87.2043 14.3161C87.9335 14.6508 88.5763 15.157 89.0814 15.7942V14.2818L93.28 14.2848ZM89.0829 21.3988C89.1119 20.6821 88.9322 19.9729 88.5669 19.3624C88.2016 18.7518 87.6674 18.268 87.0332 17.9731C86.399 17.6783 85.6937 17.5858 85.0081 17.7077C84.3225 17.8296 83.688 18.1602 83.1861 18.657C82.6843 19.154 82.3382 19.7943 82.1923 20.4956C82.0465 21.1971 82.1075 21.9273 82.3676 22.5927C82.6278 23.258 83.075 23.8278 83.6519 24.2288C84.2289 24.6298 84.9089 24.8436 85.6046 24.8428C86.0577 24.8753 86.5126 24.8097 86.9397 24.6501C87.3668 24.4905 87.7567 24.2404 88.0844 23.916C88.4121 23.5916 88.6702 23.2 88.8422 22.7664C89.0141 22.3329 89.0961 21.8671 89.0829 21.3988Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M95.7238 21.6982C95.7179 20.143 96.1596 18.6209 96.9933 17.3248C97.8269 16.0287 99.0149 15.0167 100.407 14.4173C101.799 13.8177 103.332 13.6577 104.812 13.9573C106.292 14.2569 107.653 15.0026 108.722 16.1002C109.79 17.1976 110.519 18.5975 110.816 20.1224C111.112 21.6473 110.963 23.2286 110.387 24.666C109.811 26.1035 108.835 27.3324 107.581 28.1971C106.327 29.0618 104.853 29.5234 103.344 29.5234C102.343 29.5352 101.349 29.3411 100.422 28.9523C99.4939 28.5637 98.6506 27.9882 97.9412 27.2596C97.2317 26.5311 96.6702 25.664 96.2895 24.7091C95.9087 23.7542 95.7165 22.7306 95.7238 21.6982ZM106.651 21.6982C106.633 21.0279 106.424 20.3778 106.049 19.8294C105.675 19.281 105.152 18.8585 104.546 18.6148C103.94 18.371 103.278 18.3169 102.642 18.4591C102.007 18.6013 101.426 18.9336 100.972 19.4142C100.519 19.895 100.213 20.5029 100.093 21.1619C99.9723 21.821 100.043 22.502 100.296 23.1198C100.549 23.7375 100.973 24.2647 101.516 24.6353C102.058 25.0059 102.694 25.2036 103.344 25.2035C103.79 25.2158 104.233 25.1328 104.645 24.9597C105.058 24.7866 105.432 24.5271 105.742 24.1978C106.053 23.8685 106.294 23.4764 106.451 23.0461C106.607 22.616 106.675 22.157 106.651 21.6982Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M112.978 10.3123C112.978 9.78455 113.129 9.26866 113.414 8.82986C113.698 8.39106 114.102 8.04905 114.575 7.84709C115.048 7.64514 115.568 7.5923 116.07 7.69526C116.573 7.79821 117.033 8.05235 117.396 8.42551C117.757 8.79868 118.004 9.27412 118.103 9.79172C118.203 10.3093 118.153 10.8458 117.956 11.3334C117.76 11.821 117.429 12.2377 117.003 12.5308C116.578 12.8241 116.077 12.9806 115.565 12.9806C114.882 12.9735 114.227 12.6902 113.743 12.1913C113.259 11.6924 112.984 11.0178 112.978 10.3123ZM113.413 14.2848H117.728V29.1086H113.407L113.413 14.2848Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M136.35 21.696C136.399 22.6757 136.261 23.6559 135.942 24.5801C135.624 25.5045 135.13 26.3548 134.491 27.082C133.853 27.8092 133.081 28.399 132.221 28.8176C131.361 29.2363 130.427 29.4753 129.477 29.5212C128.679 29.5661 127.879 29.4272 127.138 29.1143C126.398 28.8014 125.733 28.3225 125.194 27.7124V35.036H120.881V14.2841H125.194V15.6765C125.734 15.0668 126.398 14.5883 127.139 14.2758C127.879 13.9631 128.679 13.8244 129.477 13.8693C130.427 13.9149 131.361 14.1539 132.221 14.5725C133.082 14.9912 133.854 15.5812 134.493 16.3086C135.131 17.036 135.625 17.8865 135.943 18.811C136.262 19.7356 136.4 20.7161 136.35 21.696ZM132.036 21.696C132.02 21.0022 131.805 20.3289 131.418 19.7605C131.033 19.1921 130.492 18.7537 129.866 18.5003C129.239 18.2467 128.553 18.1895 127.896 18.3355C127.238 18.4816 126.636 18.8245 126.166 19.3213C125.696 19.8182 125.379 20.4469 125.253 21.1288C125.129 21.8108 125.201 22.5155 125.463 23.155C125.725 23.7944 126.163 24.3402 126.724 24.7239C127.285 25.1076 127.943 25.3122 128.616 25.3121C129.078 25.3333 129.539 25.2535 129.97 25.0781C130.4 24.9026 130.789 24.6354 131.112 24.2939C131.435 23.9526 131.684 23.5446 131.844 23.0969C132.003 22.6491 132.068 22.1718 132.036 21.696Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M149.659 24.6628C149.659 28.0723 146.785 29.5248 143.68 29.5248C142.426 29.6419 141.166 29.3684 140.064 28.7394C138.962 28.1106 138.068 27.1552 137.498 25.9969L141.234 23.8034C141.386 24.3387 141.71 24.8045 142.155 25.1228C142.599 25.441 143.135 25.5927 143.674 25.5522C144.709 25.5522 145.227 25.2259 145.227 24.6344C145.227 23.0023 138.153 23.8633 138.153 18.7348C138.153 15.5019 140.799 13.8728 143.79 13.8728C144.914 13.8362 146.026 14.1111 147.012 14.6689C147.998 15.2267 148.821 16.047 149.395 17.0443L145.715 19.0896C145.553 18.7013 145.284 18.3707 144.942 18.1388C144.6 17.9068 144.199 17.7839 143.79 17.7854C143.042 17.7854 142.58 18.0849 142.58 18.615C142.586 20.3055 149.659 19.178 149.659 24.6628Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M165.419 14.2857V29.1095H161.105V27.7155C160.608 28.3307 159.977 28.8153 159.262 29.1298C158.548 29.4442 157.771 29.5794 156.995 29.5243C154.091 29.5243 151.622 27.3906 151.622 23.3851V14.2857H155.936V22.7338C155.9 23.0869 155.938 23.4438 156.05 23.7797C156.161 24.1157 156.342 24.4226 156.58 24.6792C156.818 24.9357 157.107 25.1357 157.428 25.2651C157.749 25.3947 158.093 25.4506 158.436 25.4291C160.018 25.4291 161.11 24.4813 161.11 22.376V14.2902L165.419 14.2857Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M190.149 20.0092V29.1102H185.835V20.3941C185.835 18.9117 185.145 17.9639 183.765 17.9639C182.328 17.9639 181.522 19.0015 181.522 20.7505V29.1102H177.21V20.3941C177.21 18.9117 176.52 17.9639 175.139 17.9639C173.701 17.9639 172.897 19.0015 172.897 20.7505V29.1102H168.583V14.2864H172.897V15.649C173.344 15.0444 173.931 14.5651 174.604 14.2546C175.277 13.9442 176.015 13.8125 176.75 13.8716C177.488 13.8344 178.223 13.995 178.882 14.3377C179.543 14.6804 180.105 15.1936 180.516 15.8272C180.993 15.1643 181.626 14.6372 182.356 14.2952C183.085 13.9533 183.886 13.8075 184.685 13.8716C187.986 13.8731 190.149 16.3033 190.149 20.0092Z"
+                  fill="#8C96A2"
+                />
+                <path
+                  d="M193.799 14.1934C195.566 14.1934 197 12.7159 197 10.8932C197 9.07055 195.566 7.59302 193.799 7.59302C192.031 7.59302 190.598 9.07055 190.598 10.8932C190.598 12.7159 192.031 14.1934 193.799 14.1934Z"
+                  fill="#8C96A2"
+                />
+              </svg>
+            </div>
+
+            {/* 3. MYM Logo */}
+            <div className="flex items-center hover:scale-105 transition-transform cursor-pointer text-[#0f172a] dark:text-white">
+              <svg
+                width="100"
+                height="40"
+                viewBox="0 0 100 35"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <text
+                  x="0"
+                  y="28"
+                  fontFamily="sans-serif"
+                  fontSize="32"
+                  fontWeight="900"
+                  letterSpacing="-1.5"
+                  fill="currentColor"
+                >
+                  MYM
+                </text>
+              </svg>
+            </div>
           </div>
-
-          {/* 2. LogoIpsum */}
-          <div className="flex items-center hover:scale-105 transition-transform cursor-pointer text-[#94a3b8] dark:text-gray-400">
-            <svg width="197" height="40" viewBox="0 0 197 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M29.5537 17.5213C29.0034 18.0922 28.5818 18.7813 28.3192 19.5393C28.0566 20.2974 27.9595 21.1058 28.0345 21.9071L28.0084 21.8802C28.0856 22.8232 27.9623 23.7723 27.647 24.6612C27.3318 25.5501 26.8322 26.3574 26.183 27.0267C25.5339 27.6959 24.7509 28.2111 23.8888 28.5362C23.0266 28.8612 22.106 28.9883 21.1913 28.9087L21.2174 28.9357C20.1233 28.8307 19.0243 29.0761 18.0704 29.6387C17.1164 30.2012 16.3541 31.0535 15.8871 32.0791C15.4201 33.1047 15.2713 34.2539 15.4611 35.3699C15.6508 36.4859 16.1697 37.5144 16.9471 38.3153C17.7245 39.116 18.7226 39.6502 19.8052 39.8448C20.8878 40.0393 22.0023 39.8848 22.9966 39.4025C23.991 38.9201 24.8168 38.1332 25.3616 37.1493C25.9063 36.1652 26.1434 35.032 26.0405 33.9039L26.0682 33.9309C25.991 32.9877 26.1143 32.0386 26.4296 31.1497C26.7448 30.2608 27.2445 29.4536 27.8936 28.7844C28.5428 28.1151 29.3256 27.6 30.1878 27.2749C31.0499 26.9498 31.9705 26.8226 32.8853 26.9023L32.8577 26.8753C33.7514 26.9582 34.6511 26.8071 35.4732 26.436C36.2953 26.0649 37.0133 25.4859 37.5605 24.7526C38.1077 24.0194 38.4666 23.1555 38.6039 22.2411C38.7412 21.3267 38.6522 20.3914 38.3455 19.5218C38.0388 18.6523 37.5242 17.8766 36.8492 17.2668C36.1743 16.657 35.361 16.2326 34.4847 16.0331C33.6084 15.8335 32.6974 15.8653 31.8361 16.1255C30.9749 16.3857 30.1914 16.8657 29.5581 17.5213H29.5537Z" fill="#8C96A2"/>
-<path d="M18.8423 25.4064L18.8147 25.3795C19.5922 25.4602 20.3773 25.3619 21.1134 25.0914C21.8494 24.8211 22.518 24.3854 23.0708 23.8159C23.6235 23.2465 24.0466 22.5574 24.3094 21.7988C24.5722 21.0401 24.6683 20.2306 24.5905 19.429L24.6181 19.4559C24.5409 18.5129 24.6643 17.5637 24.9795 16.6749C25.2948 15.786 25.7944 14.9787 26.4436 14.3094C27.0926 13.6401 27.8756 13.125 28.7377 12.7999C29.5999 12.4749 30.5205 12.3477 31.4352 12.4273L31.4076 12.4004C32.5018 12.5063 33.6012 12.2616 34.5557 11.6998C35.5101 11.1379 36.2732 10.2861 36.7409 9.26057C37.2085 8.23508 37.358 7.08581 37.1689 5.96951C36.9798 4.85322 36.4612 3.82426 35.6841 3.02296C34.9068 2.22167 33.9089 1.68707 32.8262 1.49207C31.7435 1.29707 30.6288 1.45117 29.6342 1.93334C28.6395 2.41552 27.8133 3.20231 27.2684 4.18638C26.7234 5.17045 26.4861 6.3039 26.5889 7.43214L26.5628 7.40368C26.6402 8.34685 26.5171 9.2961 26.2018 10.1851C25.8867 11.0741 25.3869 11.8815 24.7378 12.5507C24.0887 13.2202 23.3056 13.7353 22.4434 14.0603C21.5811 14.3852 20.6604 14.5122 19.7456 14.4322L19.7718 14.4607C18.9943 14.38 18.2091 14.4783 17.4731 14.7488C16.737 15.0191 16.0684 15.4549 15.5157 16.0244C14.963 16.5938 14.5398 17.2828 14.277 18.0415C14.0142 18.8002 13.9182 19.6096 13.996 20.4113L13.9698 20.3843C14.0468 21.3274 13.9232 22.2763 13.6079 23.1651C13.2925 24.0539 12.7929 24.861 12.1438 25.5302C11.4948 26.1995 10.7119 26.7146 9.84989 27.0397C8.98786 27.3649 8.06741 27.4923 7.15274 27.4129L7.17888 27.4398C6.08459 27.3339 4.98526 27.5786 4.0308 28.1405C3.07634 28.7024 2.31323 29.5542 1.84557 30.5797C1.3779 31.6052 1.22844 32.7544 1.41758 33.8708C1.6067 34.987 2.12522 36.016 2.9024 36.8173C3.67958 37.6186 4.67758 38.1532 5.76027 38.3482C6.84297 38.5431 7.95767 38.3891 8.9523 37.9069C9.94693 37.4248 10.7731 36.638 11.318 35.6539C11.8631 34.6698 12.1003 33.5364 11.9976 32.4081L12.0252 32.435C11.948 31.492 12.0713 30.5428 12.3866 29.654C12.7019 28.7651 13.2016 27.9578 13.8506 27.2885C14.4998 26.6193 15.2827 26.1041 16.1448 25.779C17.007 25.454 17.9276 25.3269 18.8423 25.4064Z" fill="#8C96A2"/>
-<path d="M9.10576 22.402C9.65622 21.8312 10.0777 21.1421 10.34 20.384C10.6023 19.6258 10.6991 18.8174 10.6234 18.0162L10.651 18.0431C10.5737 17.0997 10.6971 16.1504 11.0125 15.2612C11.328 14.3721 11.828 13.5647 12.4774 12.8953C13.1268 12.226 13.9101 11.711 14.7726 11.3861C15.6352 11.0613 16.556 10.9345 17.471 11.0145L17.4434 10.9876C18.5373 11.0932 19.6362 10.8485 20.5902 10.2866C21.5443 9.72472 22.307 8.87313 22.7744 7.84796C23.2417 6.82279 23.391 5.67394 23.2019 4.55805C23.0128 3.44218 22.4944 2.41362 21.7175 1.61261C20.9406 0.811616 19.9431 0.27718 18.8607 0.0821871C17.7784 -0.112804 16.6642 0.041141 15.6698 0.523026C14.6755 1.00491 13.8496 1.79128 13.3045 2.7749C12.7596 3.75851 12.5222 4.8915 12.6246 6.01935L12.5985 5.9924C12.6757 6.93551 12.5524 7.88464 12.2371 8.77353C11.9219 9.66242 11.4223 10.4697 10.7731 11.1389C10.124 11.8082 9.34103 12.3233 8.47888 12.6484C7.61675 12.9735 6.69618 13.1007 5.78145 13.021L5.80759 13.0479C4.9138 12.9653 4.01425 13.1166 3.19228 13.4879C2.3703 13.8591 1.6525 14.4382 1.10541 15.1716C0.558312 15.905 0.199616 16.7689 0.0625543 17.6832C-0.074507 18.5976 0.0145027 19.5329 0.321337 20.4023C0.628165 21.2717 1.1429 22.0473 1.81783 22.657C2.49276 23.2668 3.30604 23.691 4.18233 23.8905C5.05861 24.0899 5.96953 24.058 6.83069 23.7978C7.69185 23.5376 8.47538 23.0575 9.10867 22.402H9.10576Z" fill="#8C96A2"/>
-<path d="M54.0938 7.46564H58.4071V29.107H54.0938V7.46564Z" fill="#8C96A2"/>
-<path d="M60.8508 21.6982C60.8447 20.143 61.2865 18.6209 62.1201 17.3248C62.9538 16.0287 64.1418 15.0167 65.5336 14.4173C66.9255 13.8177 68.4586 13.6577 69.9389 13.9573C71.419 14.2569 72.7797 15.0026 73.8484 16.1002C74.9172 17.1976 75.646 18.5975 75.9425 20.1224C76.239 21.6473 76.0899 23.2286 75.514 24.666C74.9381 26.1035 73.9615 27.3324 72.7077 28.1971C71.4539 29.0618 69.9794 29.5234 68.471 29.5234C67.4697 29.5352 66.4761 29.3411 65.5485 28.9523C64.6208 28.5637 63.7776 27.9882 63.068 27.2596C62.3586 26.5311 61.7971 25.664 61.4163 24.7091C61.0356 23.7542 60.8433 22.7306 60.8508 21.6982ZM71.7779 21.6982C71.7599 21.0279 71.5506 20.3778 71.1762 19.8294C70.8019 19.281 70.2791 18.8585 69.6732 18.6148C69.0672 18.371 68.405 18.3169 67.7693 18.4591C67.1337 18.6013 66.5527 18.9336 66.0993 19.4142C65.6457 19.895 65.3398 20.5029 65.2194 21.1619C65.0992 21.821 65.1701 22.502 65.4232 23.1198C65.6762 23.7375 66.1003 24.2647 66.6425 24.6353C67.1845 25.0059 67.8206 25.2036 68.471 25.2035C68.9164 25.2158 69.3595 25.1328 69.7722 24.9597C70.1851 24.7866 70.5586 24.5271 70.8692 24.1978C71.18 23.8685 71.4211 23.4764 71.5775 23.0461C71.7339 22.616 71.8021 22.157 71.7779 21.6982Z" fill="#8C96A2"/>
-<path d="M93.28 14.2848V28.36C93.28 33.3403 89.5128 35.4456 85.6889 35.4456C84.3424 35.5495 82.9944 35.2691 81.7923 34.6352C80.5904 34.0012 79.5809 33.0383 78.8746 31.8519L82.5547 29.6583C82.8516 30.2766 83.3246 30.7869 83.9104 31.1205C84.4961 31.4542 85.1668 31.5955 85.8326 31.5255C86.2582 31.5863 86.6915 31.5476 87.1005 31.4124C87.5096 31.2773 87.884 31.0489 88.1959 30.7444C88.5078 30.4399 88.7495 30.0669 88.9027 29.6532C89.056 29.2395 89.1171 28.7954 89.0814 28.354V26.999C88.5763 27.6361 87.9335 28.1424 87.2043 28.4771C86.4752 28.8117 85.68 28.9655 84.8829 28.926C82.9859 28.8644 81.1865 28.0441 79.8659 26.6387C78.5451 25.2335 77.8066 23.3534 77.8066 21.3966C77.8066 19.4398 78.5451 17.5597 79.8659 16.1544C81.1865 14.7491 82.9859 13.9288 84.8829 13.8671C85.68 13.8277 86.4752 13.9815 87.2043 14.3161C87.9335 14.6508 88.5763 15.157 89.0814 15.7942V14.2818L93.28 14.2848ZM89.0829 21.3988C89.1119 20.6821 88.9322 19.9729 88.5669 19.3624C88.2016 18.7518 87.6674 18.268 87.0332 17.9731C86.399 17.6783 85.6937 17.5858 85.0081 17.7077C84.3225 17.8296 83.688 18.1602 83.1861 18.657C82.6843 19.154 82.3382 19.7943 82.1923 20.4956C82.0465 21.1971 82.1075 21.9273 82.3676 22.5927C82.6278 23.258 83.075 23.8278 83.6519 24.2288C84.2289 24.6298 84.9089 24.8436 85.6046 24.8428C86.0577 24.8753 86.5126 24.8097 86.9397 24.6501C87.3668 24.4905 87.7567 24.2404 88.0844 23.916C88.4121 23.5916 88.6702 23.2 88.8422 22.7664C89.0141 22.3329 89.0961 21.8671 89.0829 21.3988Z" fill="#8C96A2"/>
-<path d="M95.7238 21.6982C95.7179 20.143 96.1596 18.6209 96.9933 17.3248C97.8269 16.0287 99.0149 15.0167 100.407 14.4173C101.799 13.8177 103.332 13.6577 104.812 13.9573C106.292 14.2569 107.653 15.0026 108.722 16.1002C109.79 17.1976 110.519 18.5975 110.816 20.1224C111.112 21.6473 110.963 23.2286 110.387 24.666C109.811 26.1035 108.835 27.3324 107.581 28.1971C106.327 29.0618 104.853 29.5234 103.344 29.5234C102.343 29.5352 101.349 29.3411 100.422 28.9523C99.4939 28.5637 98.6506 27.9882 97.9412 27.2596C97.2317 26.5311 96.6702 25.664 96.2895 24.7091C95.9087 23.7542 95.7165 22.7306 95.7238 21.6982ZM106.651 21.6982C106.633 21.0279 106.424 20.3778 106.049 19.8294C105.675 19.281 105.152 18.8585 104.546 18.6148C103.94 18.371 103.278 18.3169 102.642 18.4591C102.007 18.6013 101.426 18.9336 100.972 19.4142C100.519 19.895 100.213 20.5029 100.093 21.1619C99.9723 21.821 100.043 22.502 100.296 23.1198C100.549 23.7375 100.973 24.2647 101.516 24.6353C102.058 25.0059 102.694 25.2036 103.344 25.2035C103.79 25.2158 104.233 25.1328 104.645 24.9597C105.058 24.7866 105.432 24.5271 105.742 24.1978C106.053 23.8685 106.294 23.4764 106.451 23.0461C106.607 22.616 106.675 22.157 106.651 21.6982Z" fill="#8C96A2"/>
-<path d="M112.978 10.3123C112.978 9.78455 113.129 9.26866 113.414 8.82986C113.698 8.39106 114.102 8.04905 114.575 7.84709C115.048 7.64514 115.568 7.5923 116.07 7.69526C116.573 7.79821 117.033 8.05235 117.396 8.42551C117.757 8.79868 118.004 9.27412 118.103 9.79172C118.203 10.3093 118.153 10.8458 117.956 11.3334C117.76 11.821 117.429 12.2377 117.003 12.5308C116.578 12.8241 116.077 12.9806 115.565 12.9806C114.882 12.9735 114.227 12.6902 113.743 12.1913C113.259 11.6924 112.984 11.0178 112.978 10.3123ZM113.413 14.2848H117.728V29.1086H113.407L113.413 14.2848Z" fill="#8C96A2"/>
-<path d="M136.35 21.696C136.399 22.6757 136.261 23.6559 135.942 24.5801C135.624 25.5045 135.13 26.3548 134.491 27.082C133.853 27.8092 133.081 28.399 132.221 28.8176C131.361 29.2363 130.427 29.4753 129.477 29.5212C128.679 29.5661 127.879 29.4272 127.138 29.1143C126.398 28.8014 125.733 28.3225 125.194 27.7124V35.036H120.881V14.2841H125.194V15.6765C125.734 15.0668 126.398 14.5883 127.139 14.2758C127.879 13.9631 128.679 13.8244 129.477 13.8693C130.427 13.9149 131.361 14.1539 132.221 14.5725C133.082 14.9912 133.854 15.5812 134.493 16.3086C135.131 17.036 135.625 17.8865 135.943 18.811C136.262 19.7356 136.4 20.7161 136.35 21.696ZM132.036 21.696C132.02 21.0022 131.805 20.3289 131.418 19.7605C131.033 19.1921 130.492 18.7537 129.866 18.5003C129.239 18.2467 128.553 18.1895 127.896 18.3355C127.238 18.4816 126.636 18.8245 126.166 19.3213C125.696 19.8182 125.379 20.4469 125.253 21.1288C125.129 21.8108 125.201 22.5155 125.463 23.155C125.725 23.7944 126.163 24.3402 126.724 24.7239C127.285 25.1076 127.943 25.3122 128.616 25.3121C129.078 25.3333 129.539 25.2535 129.97 25.0781C130.4 24.9026 130.789 24.6354 131.112 24.2939C131.435 23.9526 131.684 23.5446 131.844 23.0969C132.003 22.6491 132.068 22.1718 132.036 21.696Z" fill="#8C96A2"/>
-<path d="M149.659 24.6628C149.659 28.0723 146.785 29.5248 143.68 29.5248C142.426 29.6419 141.166 29.3684 140.064 28.7394C138.962 28.1106 138.068 27.1552 137.498 25.9969L141.234 23.8034C141.386 24.3387 141.71 24.8045 142.155 25.1228C142.599 25.441 143.135 25.5927 143.674 25.5522C144.709 25.5522 145.227 25.2259 145.227 24.6344C145.227 23.0023 138.153 23.8633 138.153 18.7348C138.153 15.5019 140.799 13.8728 143.79 13.8728C144.914 13.8362 146.026 14.1111 147.012 14.6689C147.998 15.2267 148.821 16.047 149.395 17.0443L145.715 19.0896C145.553 18.7013 145.284 18.3707 144.942 18.1388C144.6 17.9068 144.199 17.7839 143.79 17.7854C143.042 17.7854 142.58 18.0849 142.58 18.615C142.586 20.3055 149.659 19.178 149.659 24.6628Z" fill="#8C96A2"/>
-<path d="M165.419 14.2857V29.1095H161.105V27.7155C160.608 28.3307 159.977 28.8153 159.262 29.1298C158.548 29.4442 157.771 29.5794 156.995 29.5243C154.091 29.5243 151.622 27.3906 151.622 23.3851V14.2857H155.936V22.7338C155.9 23.0869 155.938 23.4438 156.05 23.7797C156.161 24.1157 156.342 24.4226 156.58 24.6792C156.818 24.9357 157.107 25.1357 157.428 25.2651C157.749 25.3947 158.093 25.4506 158.436 25.4291C160.018 25.4291 161.11 24.4813 161.11 22.376V14.2902L165.419 14.2857Z" fill="#8C96A2"/>
-<path d="M190.149 20.0092V29.1102H185.835V20.3941C185.835 18.9117 185.145 17.9639 183.765 17.9639C182.328 17.9639 181.522 19.0015 181.522 20.7505V29.1102H177.21V20.3941C177.21 18.9117 176.52 17.9639 175.139 17.9639C173.701 17.9639 172.897 19.0015 172.897 20.7505V29.1102H168.583V14.2864H172.897V15.649C173.344 15.0444 173.931 14.5651 174.604 14.2546C175.277 13.9442 176.015 13.8125 176.75 13.8716C177.488 13.8344 178.223 13.995 178.882 14.3377C179.543 14.6804 180.105 15.1936 180.516 15.8272C180.993 15.1643 181.626 14.6372 182.356 14.2952C183.085 13.9533 183.886 13.8075 184.685 13.8716C187.986 13.8731 190.149 16.3033 190.149 20.0092Z" fill="#8C96A2"/>
-<path d="M193.799 14.1934C195.566 14.1934 197 12.7159 197 10.8932C197 9.07055 195.566 7.59302 193.799 7.59302C192.031 7.59302 190.598 9.07055 190.598 10.8932C190.598 12.7159 192.031 14.1934 193.799 14.1934Z" fill="#8C96A2"/>
-</svg>
-
-          </div>
-
-          {/* 3. MYM Logo */}
-          <div className="flex items-center hover:scale-105 transition-transform cursor-pointer text-[#0f172a] dark:text-white">
-            <svg width="100" height="40" viewBox="0 0 100 35" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-              <text x="0" y="28" fontFamily="sans-serif" fontSize="32" fontWeight="900" letterSpacing="-1.5" fill="currentColor">
-                MYM
-              </text>
-            </svg>
-          </div>
-
         </div>
       </div>
-        </div>
-      </div>
+    </div>
   );
 };
 

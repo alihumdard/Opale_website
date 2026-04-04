@@ -18,6 +18,7 @@ import Layout from "./components/Layout";
 
 // Yahan humne individual Hero/Section2 ki jagah Combined 'Landing' uthaya hai
 import LandingH from "./components/Home/LandingH";
+import LandingS from "./components/About/LandingS";
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="/" element={<Layout />}>
           {/* Jab koi website khole (root path), to Landing page dikhao */}
           <Route index element={<LandingH />} />
+          <Route path="/about" element={<LandingS />} />
           {/* <Route
             path="/services/sourcing-china"
             element={<SourcingChinaPage />}
