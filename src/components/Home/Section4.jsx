@@ -120,13 +120,13 @@ export default function Section4() {
         </div>
 
         {/* Email input */}
-        <div className="w-full mt-2">
+        <div className="w-full mt-2 flex justify-center">
           <input
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Enter Your Email"
-            className="bsolute box-border text-center text-lg w-[630px] h-[67px] left-[calc(50%-315px+1px)] top-[2594px] bg-white border border-[#83CFEF] shadow-[0px_4px_54.5px_rgba(131,207,239,0.3)] rounded-[16px]"
+            className="box-border text-center text-lg w-[90%] max-w-[630px] h-[67px] bg-white/90 border border-[#83CFEF] shadow-[0px_4px_54.5px_rgba(131,207,239,0.3)] rounded-[16px]"
             style={{ backdropFilter: "blur(8px)" }}
           />
         </div>
